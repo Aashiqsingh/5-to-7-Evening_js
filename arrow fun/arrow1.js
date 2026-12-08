@@ -8,9 +8,10 @@
 
 // const pi = 3.14;
 
-// const demo = ()=>{
-//     console.log("arrow function called...");
-// }
+const demo = ()=>{
+    console.log("arrow function called...");
+}
+
 
 // demo();
 
