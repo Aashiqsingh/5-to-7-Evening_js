@@ -12,7 +12,7 @@ const pdfHandler = (file)=>{
 }
 
 
-let fileName = "abc.word";
+let fileName = "abc.pdf";
 
 if(fileName.endsWith(".word"))
 {
